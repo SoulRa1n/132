@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог комнатных растений и кашпо: поиск, фильтры, сортировка, избранное.">
+  <title>Каталог растений — Листва</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="Листва — на главную"><svg class="logo__mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#2f5d3a"/><path d="M10 24c0-8 5-13 14-13 0 9-5 14-13 14" fill="#dfe9d8"/><path d="M10 24 18 16" stroke="#2f5d3a" stroke-width="1.6" fill="none"/></svg><span>Листва</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="care.html">Уход</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заказ</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions">
+        <button class="button button--small button--outline" type="button" data-modal-open="picker">Подобрать<span class="site-header__more"> растение</span></button>
+        <a class="cart-link" href="cart.html" data-cart-link aria-label="Корзина"><svg class="cart-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cart-link__count" data-cart-count hidden>0</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню"><svg class="nav-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <nav class="breadcrumbs container" aria-label="Хлебные крошки">
+      <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+        <li class="breadcrumbs__item" aria-current="page">Каталог</li>
+      </ol>
+    </nav>
+    <div class="container page-head">
+      <h1>Каталог растений</h1>
+      <p class="section__lead">12 позиций: от неприхотливых суккулентов до деревьев для гостиной. Ищите по названию, отбирайте по разделу и свету, откладывайте понравившееся в избранное.</p>
+    </div>
+
+    <div class="container catalog">
+      <aside class="filters" aria-labelledby="filters-title">
+        <h2 class="filters__title" id="filters-title">Фильтры</h2>
+        <form id="catalog-filters" role="search" aria-label="Поиск и фильтры каталога">
+          <div class="filters__group">
+            <label class="filters__legend" for="search">Поиск по названию</label>
+            <input class="order-form__input" id="search" name="q" type="search" placeholder="Например, монстера" autocomplete="off" maxlength="60">
+          </div>
+          <div class="filters__group">
+            <label class="filters__legend" for="category">Категория</label>
+            <select class="order-form__input" id="category" name="category">
+              <option value="all">Все категории</option>
+              <option value="large">Крупные растения</option>
+              <option value="easy">Неприхотливые</option>
+              <option value="flowering">Цветущие</option>
+              <option value="pots">Кашпо и уход</option>
+            </select>
+          </div>
+          <div class="filters__group">
+            <label class="filters__legend" for="light">Освещение в комнате</label>
+            <select class="order-form__input" id="light" name="light">
+              <option value="">Любое</option>
+              <option value="low">Мало света, окна на север</option>
+              <option value="medium">Рассеянный свет</option>
+              <option value="high">Солнечный подоконник</option>
+            </select>
+          </div>
+          <fieldset class="filters__group">
+            <legend class="filters__legend">Показать</legend>
+            <label class="filters__option"><input type="checkbox" id="only-available" name="available"> Только в наличии</label>
+            <label class="filters__option"><input type="checkbox" id="only-favorites" name="fav"> Только избранное</label>
+          </fieldset>
+          <button class="button button--outline button--block" type="button" data-catalog-reset>Сбросить фильтры</button>
+        </form>
+      </aside>
+
+      <div class="catalog__content">
+        <ul class="catalog__tabs" aria-label="Быстрый выбор категории">
+          <li><button class="catalog__tab" type="button" data-category-tab="all" aria-pressed="true">Все</button></li>
+          <li><button class="catalog__tab" type="button" data-category-tab="large" aria-pressed="false">Крупные растения</button></li>
+          <li><button class="catalog__tab" type="button" data-category-tab="easy" aria-pressed="false">Неприхотливые</button></li>
+          <li><button class="catalog__tab" type="button" data-category-tab="flowering" aria-pressed="false">Цветущие</button></li>
+          <li><button class="catalog__tab" type="button" data-category-tab="pots" aria-pressed="false">Кашпо и уход</button></li>
+        </ul>
+        <div class="catalog__toolbar">
+          <p class="catalog__count" id="catalog-count" role="status" tabindex="-1">Загружаем каталог…</p>
+          <div class="catalog__sort">
+            <label class="catalog__sort-label" for="sort">Сортировка</label>
+            <select class="order-form__input" id="sort" name="sort">
+              <option value="popular">Сначала популярные</option>
+              <option value="price-asc">Сначала дешёвые</option>
+              <option value="price-desc">Сначала дорогие</option>
+              <option value="title">По названию, А–Я</option>
+              <option value="rating">По рейтингу</option>
+            </select>
+          </div>
+        </div>
+
+        <ul class="product-grid" id="catalog-grid" aria-label="Товары"></ul>
+    <noscript><p class="container empty-state">Эта страница работает на JavaScript. Включите его в настройках браузера.</p></noscript>
+        <div class="empty-state" id="catalog-empty" hidden>
+          <h2 class="empty-state__title">Ничего не нашлось</h2>
+          <p class="empty-state__text" data-empty-text></p>
+          <button class="button" type="button" data-catalog-reset>Сбросить фильтры</button>
+        </div>
+        <nav class="pagination" id="pagination" aria-label="Страницы каталога" hidden>
+          <ul class="pagination__list"></ul>
+        </nav>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="logo" href="index.html"><svg class="logo__mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#2f5d3a"/><path d="M10 24c0-8 5-13 14-13 0 9-5 14-13 14" fill="#dfe9d8"/><path d="M10 24 18 16" stroke="#2f5d3a" stroke-width="1.6" fill="none"/></svg><span>Листва</span></a>
+          <p>Комнатные растения из подмосковных теплиц. Привозим в коробке-домике и помогаем с уходом первые три месяца.</p>
+        </div>
+        <nav aria-label="Разделы магазина">
+          <h2 class="site-footer__title">Магазин</h2>
+          <ul class="site-footer__list">
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="catalog.html?category=flowering">Цветущие</a></li>
+            <li><a href="catalog.html?category=pots">Кашпо и уход</a></li>
+            <li><a href="product.html">Хит недели</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Покупателям">
+          <h2 class="site-footer__title">Покупателям</h2>
+          <ul class="site-footer__list">
+            <li><a href="order.html">Оформить заказ</a></li>
+            <li><a href="order.html#delivery">Доставка и оплата</a></li>
+            <li><a href="care.html">Памятка по уходу</a></li>
+            <li><a href="contacts.html#faq">Вопросы и ответы</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="site-footer__title">Контакты</h2>
+          <address>
+            <ul class="site-footer__list">
+              <li>Москва, ул. Садовая-Черногрязская, 8</li>
+              <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+              <li><a href="mailto:hello@listva-plants.ru">hello@listva-plants.ru</a></li>
+              <li>Ежедневно 10:00–21:00</li>
+            </ul>
+          </address>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© 2026 Листва. Учебный проект.</p>
+        <p>Аппаев Цецен, ЭФБО-13-25</p>
+      </div>
+    </div>
+  </footer>
+  <a class="to-top" href="#top" aria-label="Наверх"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+  <dialog class="modal" id="picker" aria-labelledby="picker-title">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+      <h2 class="modal__title" id="picker-title">Подберём растение под вашу комнату</h2>
+      <p class="modal__text">Два вопроса — и откроем подходящий раздел каталога.</p>
+      <form class="modal__form" action="catalog.html" method="get">
+        <div class="order-form__field">
+          <label class="order-form__label" for="picker-type">Что важнее всего?</label>
+          <select class="order-form__input" id="picker-type" name="category">
+              <option value="large">Крупные растения</option>
+              <option value="easy">Неприхотливые</option>
+              <option value="flowering">Цветущие</option>
+          </select>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="picker-light">Сколько света в комнате?</label>
+          <select class="order-form__input" id="picker-light" name="light">
+            <option value="low">Окна на север, мало солнца</option>
+            <option value="medium">Рассеянный свет весь день</option>
+            <option value="high">Солнечный подоконник</option>
+          </select>
+        </div>
+        <button class="button button--block" type="submit">Показать растения</button>
+      </form>
+    </div>
+  </dialog>
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+  <script src="js/data.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/dom.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/favorites.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/cards.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/product.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

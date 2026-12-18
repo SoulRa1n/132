@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Листва — магазин комнатных растений с доставкой по Москве.">
+  <title>Комнатные растения с доставкой — Листва</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="Листва — на главную"><svg class="logo__mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#2f5d3a"/><path d="M10 24c0-8 5-13 14-13 0 9-5 14-13 14" fill="#dfe9d8"/><path d="M10 24 18 16" stroke="#2f5d3a" stroke-width="1.6" fill="none"/></svg><span>Листва</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="index.html" aria-current="page">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="care.html">Уход</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заказ</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions">
+        <button class="button button--small button--outline" type="button" data-modal-open="picker">Подобрать<span class="site-header__more"> растение</span></button>
+        <a class="cart-link" href="cart.html" data-cart-link aria-label="Корзина"><svg class="cart-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cart-link__count" data-cart-count hidden>0</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню"><svg class="nav-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">Комнатные растения с доставкой</span>
+          <h1 class="hero__title">Зелёный угол, <em>который приживётся</em></h1>
+          <p class="hero__text">Подбираем растения под свет и ритм вашей квартиры, привозим за день и остаёмся на связи, пока растение не освоится.</p>
+          <div class="hero__actions">
+            <a class="button" href="catalog.html">Перейти в каталог</a>
+            <button class="button button--outline" type="button" data-modal-open="picker">Подобрать растение</button>
+          </div>
+          <nav class="hero__links" aria-label="Разделы страницы">
+            <a href="#advantages">Почему мы</a>
+            <a href="#popular">Популярное</a>
+            <a href="#how">Как заказать</a>
+            <a href="#reviews">Отзывы</a>
+          </nav>
+          <ul class="hero__facts">
+            <li><span class="hero__fact-value">120+</span><span class="hero__fact-label">видов в наличии</span></li>
+            <li><span class="hero__fact-value">1 день</span><span class="hero__fact-label">доставка по Москве</span></li>
+            <li><span class="hero__fact-value">4,9</span><span class="hero__fact-label">средняя оценка</span></li>
+          </ul>
+        </div>
+        <div class="hero__media">
+          <picture><source type="image/webp" srcset="images/hero-480.webp 480w, images/hero-640.webp 640w, images/hero-960.webp 960w" sizes="(min-width: 1024px) 50vw, 100vw"><img class="hero__image" src="images/hero-640.png" srcset="images/hero-480.png 480w, images/hero-640.png 640w, images/hero-960.png 960w" sizes="(min-width: 1024px) 50vw, 100vw" alt="Монстера, сансевиерия и пилея на подоконнике у окна" width="640" height="548" loading="eager" decoding="async"></picture>
+          <p class="hero__note hero__note--top"><span class="hero__note-dot" aria-hidden="true"></span>Сегодня в наличии 37 растений</p>
+          <p class="hero__note hero__note--bottom">Бесплатная доставка от 3000 ₽</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="advantages" aria-labelledby="advantages-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Почему Листва</span>
+            <h2 class="section__title" id="advantages-title">Растения, которые не придётся спасать</h2>
+          </div>
+        </div>
+        <ul class="features">
+          <li class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19 13 11"/></svg>
+            <h3 class="feature__title">Из своих теплиц</h3>
+            <p class="feature__text">Растения 2–3 недели привыкают к комнатному свету, прежде чем поехать к вам.</p>
+          </li>
+          <li class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8 12 3l9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>
+            <h3 class="feature__title">Коробка-домик</h3>
+            <p class="feature__text">Фиксируем горшок и укрываем листья: доезжают без сломанных побегов.</p>
+          </li>
+          <li class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+            <h3 class="feature__title">Гарантия 14 дней</h3>
+            <p class="feature__text">Если растение заболело в первые две недели — заменим без вопросов.</p>
+          </li>
+          <li class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>
+            <h3 class="feature__title">Агроном на связи</h3>
+            <p class="feature__text">Пишите в чат с фото листа — ответим, что не так, в течение часа.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="popular" aria-labelledby="popular-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Выбор покупателей</span>
+            <h2 class="section__title" id="popular-title">Популярное этой осенью</h2>
+            <p class="section__lead">Растения, которые спокойно переносят отопительный сезон и короткий световой день.</p>
+          </div>
+          <a class="button button--outline" href="catalog.html">Весь каталог</a>
+        </div>
+        <ul class="product-grid" data-featured="4" aria-label="Популярные товары"></ul>
+        <noscript><p class="empty-state">Подборка строится на JavaScript. <a href="catalog.html">Открыть каталог</a></p></noscript>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="how-title">Как сделать заказ</h2>
+        </div>
+        <ol class="steps">
+          <li class="steps__item">
+            <h3 class="steps__title">Выберите растение</h3>
+            <p class="steps__text">В каталоге у каждого растения указаны свет, полив и высота.</p>
+          </li>
+          <li class="steps__item">
+            <h3 class="steps__title">Оформите заказ</h3>
+            <p class="steps__text">Оставьте адрес и удобный интервал — перезвоним за 15 минут.</p>
+          </li>
+          <li class="steps__item">
+            <h3 class="steps__title">Получите и поставьте</h3>
+            <p class="steps__text">Курьер привезёт в коробке-домике и подскажет, где растению будет лучше.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" id="reviews-title">Что пишут покупатели</h2>
+        </div>
+        <div class="reviews">
+        <figure class="review">
+          <blockquote class="review__text">«Монстера приехала с новым листом в трубочке, через неделю он раскрылся. Упаковка — отдельный восторг.»</blockquote>
+          <figcaption class="review__author">Ольга, Москва</figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote class="review__text">«Взял сансевиерию в офис без окон. Полгода, ни одного жёлтого листа, поливаю раз в месяц.»</blockquote>
+          <figcaption class="review__author">Денис, Химки</figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote class="review__text">«Агроном по фото определил, что я заливаю фикус. Сменила грунт по их памятке — ожил.»</blockquote>
+          <figcaption class="review__author">Марина, Москва</figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" aria-labelledby="cta-title">
+      <div class="cta">
+        <div>
+          <h2 class="cta__title" id="cta-title">Не знаете, с чего начать?</h2>
+          <p class="cta__text">Расскажите о комнате — подскажем три растения, которые точно приживутся.</p>
+        </div>
+        <button class="button button--accent" type="button" data-modal-open="picker">Подобрать растение</button>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="logo" href="index.html"><svg class="logo__mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#2f5d3a"/><path d="M10 24c0-8 5-13 14-13 0 9-5 14-13 14" fill="#dfe9d8"/><path d="M10 24 18 16" stroke="#2f5d3a" stroke-width="1.6" fill="none"/></svg><span>Листва</span></a>
+          <p>Комнатные растения из подмосковных теплиц. Привозим в коробке-домике и помогаем с уходом первые три месяца.</p>
+        </div>
+        <nav aria-label="Разделы магазина">
+          <h2 class="site-footer__title">Магазин</h2>
+          <ul class="site-footer__list">
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="catalog.html?category=flowering">Цветущие</a></li>
+            <li><a href="catalog.html?category=pots">Кашпо и уход</a></li>
+            <li><a href="product.html">Хит недели</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Покупателям">
+          <h2 class="site-footer__title">Покупателям</h2>
+          <ul class="site-footer__list">
+            <li><a href="order.html">Оформить заказ</a></li>
+            <li><a href="order.html#delivery">Доставка и оплата</a></li>
+            <li><a href="care.html">Памятка по уходу</a></li>
+            <li><a href="contacts.html#faq">Вопросы и ответы</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="site-footer__title">Контакты</h2>
+          <address>
+            <ul class="site-footer__list">
+              <li>Москва, ул. Садовая-Черногрязская, 8</li>
+              <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+              <li><a href="mailto:hello@listva-plants.ru">hello@listva-plants.ru</a></li>
+              <li>Ежедневно 10:00–21:00</li>
+            </ul>
+          </address>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© 2026 Листва. Учебный проект.</p>
+        <p>Аппаев Цецен, ЭФБО-13-25</p>
+      </div>
+    </div>
+  </footer>
+  <a class="to-top" href="#top" aria-label="Наверх"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+  <dialog class="modal" id="picker" aria-labelledby="picker-title">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+      <h2 class="modal__title" id="picker-title">Подберём растение под вашу комнату</h2>
+      <p class="modal__text">Два вопроса — и откроем подходящий раздел каталога.</p>
+      <form class="modal__form" action="catalog.html" method="get">
+        <div class="order-form__field">
+          <label class="order-form__label" for="picker-type">Что важнее всего?</label>
+          <select class="order-form__input" id="picker-type" name="category">
+              <option value="large">Крупные растения</option>
+              <option value="easy">Неприхотливые</option>
+              <option value="flowering">Цветущие</option>
+          </select>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="picker-light">Сколько света в комнате?</label>
+          <select class="order-form__input" id="picker-light" name="light">
+            <option value="low">Окна на север, мало солнца</option>
+            <option value="medium">Рассеянный свет весь день</option>
+            <option value="high">Солнечный подоконник</option>
+          </select>
+        </div>
+        <button class="button button--block" type="submit">Показать растения</button>
+      </form>
+    </div>
+  </dialog>
+  <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+  <script src="js/data.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/dom.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/favorites.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/cards.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/product.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
