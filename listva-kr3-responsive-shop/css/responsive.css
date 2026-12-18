@@ -1,0 +1,220 @@
+/* ==========================================================================
+   Листва — адаптивные стили (Mobile First)
+   Базовые стили в style.css рассчитаны на телефон от 360px.
+   Здесь только расширения для больших экранов: min-width.
+   Контрольные точки: 600px · 768px · 1024px · 1280px
+   ========================================================================== */
+
+/* ---------- ≥ 600px: крупный телефон в альбомной ориентации, маленький планшет ---------- */
+@media (min-width: 600px) {
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .order-form__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .site-footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .table-hint {
+    display: none;
+  }
+}
+
+/* ---------- ≥ 768px: планшет ---------- */
+@media (min-width: 768px) {
+  :root {
+    --gutter: 24px;
+    --header-height: 72px;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  .section {
+    padding-block: var(--space-2xl);
+  }
+
+  .section__head {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-lg);
+    margin-bottom: var(--space-xl);
+  }
+
+  .hero__title {
+    font-size: 48px;
+  }
+
+  .hero__facts {
+    gap: var(--space-xl);
+  }
+
+  .steps {
+    flex-direction: row;
+  }
+
+  .product {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-card {
+    padding: var(--space-xl);
+  }
+
+  .contacts,
+  .reviews {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .care-guide {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cta {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-xl);
+    padding: var(--space-xl);
+  }
+
+  .modal__inner {
+    padding: var(--space-xl);
+  }
+
+  .site-footer__bottom {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+/* ---------- ≥ 1024px: небольшой ноутбук ---------- */
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 48px;
+  }
+
+  h2 {
+    font-size: 34px;
+  }
+
+  h3 {
+    font-size: 21px;
+  }
+
+  /* Навигация снова в строку, кнопка-бургер не нужна */
+  .site-header__inner {
+    gap: var(--space-lg);
+  }
+
+  .site-nav,
+  .js .site-nav {
+    position: static;
+    display: block;
+    margin-left: auto;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .site-nav__list {
+    flex-direction: row;
+  }
+
+  .site-nav__link {
+    padding: 8px 14px;
+  }
+
+  .site-header__actions {
+    margin-left: 0;
+  }
+
+  .js .nav-toggle {
+    display: none;
+  }
+
+  .hero {
+    padding-block: var(--space-xl) var(--space-2xl);
+  }
+
+  .hero__grid {
+    grid-template-columns: 1.05fr 1fr;
+    gap: var(--space-xl);
+  }
+
+  .hero__note--top {
+    left: -20px;
+  }
+
+  .features {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .catalog {
+    grid-template-columns: 260px 1fr;
+    gap: var(--space-xl);
+  }
+
+  .filters {
+    position: sticky;
+  }
+
+  .checkout {
+    grid-template-columns: 1fr 340px;
+  }
+
+  .summary {
+    position: sticky;
+  }
+
+  .split {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .site-footer__grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  }
+
+  .table-wrapper .data-table {
+    min-width: 0;
+  }
+}
+
+/* ---------- ≥ 1280px: широкий экран ---------- */
+@media (min-width: 1280px) {
+  .site-header__more {
+    display: inline;
+  }
+
+  .hero__title {
+    font-size: 58px;
+  }
+
+  .to-top {
+    right: var(--space-lg);
+    bottom: var(--space-lg);
+  }
+}
+
+/* ---------- Пользовательские настройки ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

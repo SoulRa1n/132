@@ -1,0 +1,239 @@
+/* Листва · КР2. Точечные настройки поверх Bootstrap 5.3.8 */
+
+/* 1. Фирменные цвета через переменные Bootstrap */
+:root {
+  --leaf-forest: #24452c;
+  --leaf-green: #2f5d3a;
+  --leaf-green-dark: #1f4128;
+  --leaf-sand: #efe5cf;
+  --leaf-terracotta: #b4532c;
+
+  --bs-primary: var(--leaf-green);
+  --bs-primary-rgb: 47, 93, 58;
+  --bs-body-bg: #f8f5ee;
+  --bs-body-color: #1f2a1f;
+  --bs-link-color: var(--leaf-green);
+  --bs-link-color-rgb: 47, 93, 58;
+  --bs-link-hover-color: var(--leaf-green-dark);
+  --bs-link-hover-color-rgb: 31, 65, 40;
+  --bs-border-radius: 0.75rem;
+  --bs-border-radius-lg: 1rem;
+  --bs-focus-ring-color: rgba(180, 83, 44, 0.35);
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+h1,
+h2,
+.display-6,
+.brand-word {
+  font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  font-weight: 600;
+}
+
+/* 2. Кнопки в цветах проекта */
+.btn-primary {
+  --bs-btn-bg: var(--leaf-green);
+  --bs-btn-border-color: var(--leaf-green);
+  --bs-btn-hover-bg: var(--leaf-green-dark);
+  --bs-btn-hover-border-color: var(--leaf-green-dark);
+  --bs-btn-active-bg: var(--leaf-green-dark);
+  --bs-btn-active-border-color: var(--leaf-green-dark);
+  --bs-btn-disabled-bg: var(--leaf-green);
+  --bs-btn-disabled-border-color: var(--leaf-green);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--leaf-green);
+  --bs-btn-border-color: var(--leaf-green);
+  --bs-btn-hover-bg: var(--leaf-green);
+  --bs-btn-hover-border-color: var(--leaf-green);
+  --bs-btn-active-bg: var(--leaf-green-dark);
+  --bs-btn-active-border-color: var(--leaf-green-dark);
+}
+
+/* Собственный вариант кнопки: песочная на тёмном фоне */
+.btn-sand {
+  --bs-btn-color: var(--leaf-forest);
+  --bs-btn-bg: var(--leaf-sand);
+  --bs-btn-border-color: var(--leaf-sand);
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: var(--leaf-terracotta);
+  --bs-btn-hover-border-color: var(--leaf-terracotta);
+  --bs-btn-active-bg: #94411f;
+  --bs-btn-focus-shadow-rgb: 180, 83, 44;
+  font-weight: 600;
+}
+
+.nav-pills {
+  --bs-nav-pills-link-active-bg: var(--leaf-green);
+}
+
+.pagination {
+  --bs-pagination-color: var(--leaf-green);
+  --bs-pagination-active-bg: var(--leaf-green);
+  --bs-pagination-active-border-color: var(--leaf-green);
+}
+
+/* 3. Поля формы: фокус и отмеченные чекбоксы в цвете проекта */
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: var(--leaf-green);
+  box-shadow: 0 0 0 0.25rem rgba(47, 93, 58, 0.2);
+}
+
+.form-check-input:checked {
+  background-color: var(--leaf-green);
+  border-color: var(--leaf-green);
+}
+
+.accordion {
+  --bs-accordion-active-bg: #e4eedf;
+  --bs-accordion-active-color: var(--leaf-green-dark);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(47, 93, 58, 0.2);
+}
+
+/* 4. Фоны и блоки, которых нет в Bootstrap */
+.bg-forest {
+  background-color: var(--leaf-forest);
+}
+
+.bg-sand {
+  background-color: var(--leaf-sand);
+}
+
+.cat-large { background-color: #e7efe0; }
+.cat-easy { background-color: #efe9da; }
+.cat-flowering { background-color: #f3e4dc; }
+.cat-pots { background-color: #ece4d6; }
+
+.hero-title {
+  letter-spacing: -0.02em;
+}
+
+.hero-slide {
+  min-height: 360px;
+}
+
+.hero-slide__text {
+  padding: 1.5rem 3.5rem;
+}
+
+#heroCarousel .carousel-control-prev,
+#heroCarousel .carousel-control-next {
+  width: 3rem;
+}
+
+.hero-slide__img {
+  max-width: 260px;
+  width: 70%;
+  height: auto;
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: var(--leaf-forest);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(36, 69, 44, 0.75);
+  border-radius: 50%;
+  background-size: 55%;
+}
+
+.feature-card {
+  background-color: #fbf8f1;
+}
+
+.feature-num {
+  font: 600 2rem/1 Georgia, serif;
+  color: var(--leaf-terracotta);
+}
+
+.subscribe {
+  color: #f8f5ee;
+  background: linear-gradient(120deg, var(--leaf-forest), var(--leaf-green));
+}
+
+/* 5. Карточка товара: модификации поверх .card */
+.card-plant {
+  border: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-plant:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(31, 42, 31, 0.12) !important;
+}
+
+.card-plant__media {
+  overflow: hidden;
+  border-top-left-radius: var(--bs-card-inner-border-radius);
+  border-top-right-radius: var(--bs-card-inner-border-radius);
+}
+
+.card-plant__media img {
+  aspect-ratio: 1;
+  object-fit: contain;
+  padding: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.card-plant:hover .card-plant__media img {
+  transform: scale(1.05);
+}
+
+.card-plant--muted .card-plant__media img {
+  filter: grayscale(0.8);
+  opacity: 0.7;
+}
+
+.thumb img {
+  border: 2px solid transparent;
+}
+
+.thumb:hover img,
+.thumb:focus-visible img {
+  border-color: var(--leaf-green);
+}
+
+.filter-card,
+.order-summary {
+  top: 5rem;
+}
+
+@media (min-width: 992px) {
+  .filter-card {
+    position: sticky;
+  }
+}
+
+/* 6. Подвал */
+.footer-forest {
+  color: #f1ede2;
+  background-color: var(--leaf-forest);
+}
+
+.footer-forest a {
+  color: #f1ede2;
+  text-decoration: none;
+}
+
+.footer-forest a:hover {
+  color: #f1d36b;
+  text-decoration: underline;
+}
+
+/* 7. Уточнения для маленьких экранов */
+@media (max-width: 575.98px) {
+  .hero-slide {
+    min-height: 0;
+  }
+
+  .display-4 {
+    font-size: 2.2rem;
+  }
+}

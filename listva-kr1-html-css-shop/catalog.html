@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог комнатных растений и кашпо: цены, наличие, условия ухода.">
+  <title>Каталог растений — Листва</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="Листва — на главную"><svg class="logo__mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#2f5d3a"/><path d="M10 24c0-8 5-13 14-13 0 9-5 14-13 14" fill="#dfe9d8"/><path d="M10 24 18 16" stroke="#2f5d3a" stroke-width="1.6" fill="none"/></svg><span>Листва</span></a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="care.html">Уход</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заказ</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions">
+        <button class="button button--small button--outline" type="button" data-modal-open="picker">Подобрать растение</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <nav class="breadcrumbs container" aria-label="Хлебные крошки">
+      <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+        <li class="breadcrumbs__item" aria-current="page">Каталог</li>
+      </ol>
+    </nav>
+    <div class="container page-head">
+      <h1>Каталог растений</h1>
+      <p class="section__lead">12 позиций: от неприхотливых суккулентов до деревьев для гостиной.</p>
+    </div>
+
+    <div class="container catalog">
+      <aside class="filters" aria-labelledby="filters-title">
+        <h2 class="filters__title" id="filters-title">Фильтры</h2>
+        <form action="catalog.html" method="get">
+          <fieldset class="filters__group">
+            <legend class="filters__legend">Категория</legend>
+          <label class="filters__option"><input type="checkbox" name="category" value="large" checked> Крупные растения</label>
+          <label class="filters__option"><input type="checkbox" name="category" value="easy" checked> Неприхотливые</label>
+          <label class="filters__option"><input type="checkbox" name="category" value="flowering" checked> Цветущие</label>
+          <label class="filters__option"><input type="checkbox" name="category" value="pots" checked> Кашпо и уход</label>
+          </fieldset>
+          <fieldset class="filters__group">
+            <legend class="filters__legend">Цена, ₽</legend>
+            <div class="filters__range">
+              <label class="visually-hidden" for="price-from">Цена от</label>
+              <input class="order-form__input" id="price-from" name="from" type="number" min="0" step="100" placeholder="от 690">
+              <label class="visually-hidden" for="price-to">Цена до</label>
+              <input class="order-form__input" id="price-to" name="to" type="number" min="0" step="100" placeholder="до 5690">
+            </div>
+          </fieldset>
+          <fieldset class="filters__group">
+            <legend class="filters__legend">Наличие</legend>
+            <label class="filters__option"><input type="checkbox" name="available" value="1"> Только в наличии</label>
+          </fieldset>
+          <button class="button button--block" type="submit">Применить</button>
+        </form>
+      </aside>
+
+      <div class="catalog__content">
+        <ul class="catalog__tabs" aria-label="Быстрый переход к разделу">
+          <li><a class="catalog__tab" href="#large">Крупные растения</a></li>
+          <li><a class="catalog__tab" href="#easy">Неприхотливые</a></li>
+          <li><a class="catalog__tab" href="#flowering">Цветущие</a></li>
+          <li><a class="catalog__tab" href="#pots">Кашпо и уход</a></li>
+        </ul>
+        <div class="catalog__toolbar">
+          <p class="catalog__count">Найдено: 12 товаров, 1 нет в наличии</p>
+          <div class="catalog__sort">
+            <label class="visually-hidden" for="sort">Сортировка</label>
+            <select class="order-form__input" id="sort" name="sort">
+              <option value="popular">Сначала популярные</option>
+              <option value="cheap">Сначала дешёвые</option>
+              <option value="expensive">Сначала дорогие</option>
+            </select>
+          </div>
+        </div>
+
+        <section class="catalog__group" id="large" aria-labelledby="large-title">
+          <h2 class="catalog__group-title" id="large-title">Крупные растения</h2>
+          <ul class="product-grid">
+          <li>
+            <article class="product-card">
+              <span class="product-card__badge">Хит</span>
+              <a class="product-card__media" href="product.html" tabindex="-1" aria-hidden="true">
+                <img class="product-card__image" src="images/plants/monstera.svg" alt="Монстера деликатесная в терракотовом горшке" width="400" height="400" loading="lazy">
+              </a>
+              <p class="product-card__category">Крупные растения</p>
+              <h3 class="product-card__title"><a href="product.html">Монстера деликатесная</a></h3>
+              <p class="product-card__description">Резные листья до 40 см, быстро растёт в светлой комнате.</p>
+              <ul class="product-card__meta"><li class="product-card__chip">Свет: рассеянный</li><li class="product-card__chip">Высота 70 см</li></ul>
+              <div class="product-card__footer">
+                <p class="product-card__price">3 490 ₽</p>
+                <div>
+                  <a class="button button--small" href="order.html" aria-label="Заказать: Монстера деликатесная">Заказать</a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="product-card">
+              <a class="product-card__media" href="product.html" tabindex="-1" aria-hidden="true">
+                <img class="product-card__image" src="images/plants/ficus.svg" alt="Фикус лировидный в терракотовом горшке" width="400" height="400" loading="lazy">
+              </a>
+              <p class="product-card__category">Крупные растения</p>
+              <h3 class="product-card__title"><a href="product.html">Фикус лировидный</a></h3>
+              <p class="product-card__description">Крупные листья-скрипки, держит форму без подвязки.</p>
+              <ul class="product-card__meta"><li class="product-card__chip">Свет: яркий рассеянный</li><li class="product-card__chip">Высота 90 см</li></ul>
+              <div class="product-card__footer">
+                <p class="product-card__price">4 290 ₽</p>
+                <div>
+                  <a class="button button--small" href="order.html" aria-label="Заказать: Фикус лировидный">Заказать</a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="product-card product-card--unavailable">
+              <a class="product-card__media" href="product.html" tabindex="-1" aria-hidden="true">
+                <img class="product-card__image" src="images/plants/olive.svg" alt="Оливковое дерево в терракотовом горшке" width="400" height="400" loading="lazy">
+              </a>
+              <p class="product-card__category">Крупные растения</p>
+              <h3 class="product-card__title"><a href="product.html">Оливковое дерево</a></h3>
+              <p class="product-card__description">Серебристая крона для светлой гостиной или балкона.</p>
+              <ul class="product-card__meta"><li class="product-card__chip">Свет: прямое солнце</li><li class="product-card__chip">Высота 110 см</li></ul>
+              <div class="product-card__footer">
+                <p class="product-card__price">5 690 ₽</p>
+                <div>
+                  <span class="product-card__status">Нет в наличии</span>
+                  <button class="button button--small" type="button" disabled>Заказать</button>
+                </div>
+              </div>
+            </article>
+          </li>
+          </ul>
+        </section>
+
+        <section class="catalog__group" id="easy" aria-labelledby="easy-title">
+          <h2 class="catalog__group-title" id="easy-title">Неприхотливые</h2>
+          <ul class="product-grid">
+          <li>
+            <article class="product-card">
+              <span class="product-card__badge">Хит</span>
+              <a class="product-card__media" href="product.html" tabindex="-1" aria-hidden="true">
+                <img class="product-card__image" src="images/plants/sansevieria.svg" alt="Сансевиерия «Лауренти» в терракотовом горшке" width="400" height="400" loading="lazy">
+              </a>
+              <p class="product-card__category">Неприхотливые</p>
+              <h3 class="product-card__title"><a href="product.html">Сансевиерия «Лауренти»</a></h3>
+              <p class="product-card__description">Переживёт отпуск и тёмный угол, очищает воздух.</p>
+              <ul class="product-card__meta"><li class="product-card__chip">Свет: любой</li><li class="product-card__chip">Высота 45 см</li></ul>
+              <div class="product-card__footer">
+                <p class="product-card__price">1 290 ₽</p>
+                <div>
+                  <a class="button button--small" href="order.html" aria-label="Заказать: Сансевиерия «Лауренти»">Заказать</a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="product-card">
+              <a class="product-card__media" href="product.html" tabindex="-1" aria-hidden="true">
+                <img class="product-card__image" src="images/plants/zamioculcas.svg" alt="Замиокулькас в терракотовом горшке" width="400" height="400" loading="lazy">
+              </a>
+              <p class="product-card__category">Неприхотливые</p>
+              <h3 class="product-card__title"><a href="product.html">Замиокулькас</a></h3>
+              <p class="product-card__description">Глянцевые побеги, запасает воду в клубнях.</p>
+              <ul class="product-card__meta"><li class="product-card__chip">Свет: полутень</li><li class="product-card__chip">Высота 55 см</li></ul>
+              <div class="product-card__footer">
+                <p class="product-card__price">1 890 ₽</p>
+                <div>
+                  <a class="button button--small" href="order.html" aria-label="Заказать: Замиокулькас">Заказать</a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="product-card">
+              <a class="product-card__media" href="product.html" tabindex="-1" aria-hidden="true">
+                <img class="product-card__image" src="images/plants/chlorophytum.svg" alt="Хлорофитум хохлатый в терракотовом горшке" width="400" height="400" loading="lazy">
+              </a>
+              <p class="product-card__category">Неприхотливые</p>
+              <h3 class="product-card__title"><a href="product.html">Хлорофитум хохлатый</a></h3>
+              <p class="product-card__description">Дуговые листья и детки на усах, подходит для полки.</p>
+              <ul class="product-card__meta"><li class="product-card__chip">Свет: любой</li><li class="product-card__chip">Высота 25 см</li></ul>
+              <div class="product-card__footer">
+                <p class="product-card__price">690 ₽</p>
+                <div>
+                  <a class="button button--small" href="order.html" aria-label="Заказать: Хлорофитум хохлатый">Заказать</a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="product-card">
+              <span class="product-card__badge product-card__badge--new">Новинка</span>
+              <a class="product-card__media" href="product.html" tabindex="-1" aria-hidden="true">
+                <img class="product-card__image" src="images/plants/pilea.svg" alt="Пилея пеперомиевидная в терракотовом горшке" width="400" height="400" loading="lazy">
+              </a>
+              <p class="product-card__category">Неприхотливые</p>
+              <h3 class="product-card__title"><a href="product.html">Пилея пеперомиевидная</a></h3>
+              <p class="product-card__description">Круглые листья-монетки на тонких черешках.</p>
+              <ul class="product-card__meta"><li class="product-card__chip">Свет: рассеянный</li><li class="product-card__chip">Высота 20 см</li></ul>
+              <div class="product-card__footer">
+                <p class="product-card__price">890 ₽</p>
+                <div>
+                  <a class="button button--small" href="order.html" aria-label="Заказать: Пилея пеперомиевидная">Заказать</a>
+                </div>
+              </div>
+            </article>
+          </li>
+          </ul>
+        </section>
+
+        <section class="catalog__group" id="flowering" aria-labelledby="flowering-title">
+          <h2 class="catalog__group-title" id="flowering-title">Цветущие</h2>
+          <ul class="product-grid">
+          <li>
+            <article class="product-card">
+              <span class="product-card__badge product-card__badge--new">Новинка</span>
+              <a class="product-card__media" href="product.html" tabindex="-1" aria-hidden="true">
+                <img class="product-card__image" src="images/plants/spathiphyllum.svg" alt="Спатифиллум «Свит Шопен» в терракотовом горшке" width="400" height="400" loading="lazy">
+              </a>
+              <p class="product-card__category">Цветущие</p>
+              <h3 class="product-card__title"><a href="product.html">Спатифиллум «Свит Шопен»</a></h3>
+              <p class="product-card__description">Белые соцветия весной и осенью, сам «просит» полива.</p>
+              <ul class="product-card__meta"><li class="product-card__chip">Свет: полутень</li><li class="product-card__chip">Высота 40 см</li></ul>
+              <div class="product-card__footer">
+                <p class="product-card__price">1 590 ₽</p>
+                <div>
+                  <a class="button button--small" href="order.html" aria-label="Заказать: Спатифиллум «Свит Шопен»">Заказать</a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="product-card product-card--sale">
+              <span class="product-card__badge product-card__badge--sale">Скидка</span>
+              <a class="product-card__media" href="product.html" tabindex="-1" aria-hidden="true">
+                <img class="product-card__image" src="images/plants/anthurium.svg" alt="Антуриум «Андре» в терракотовом горшке" width="400" height="400" loading="lazy">
+              </a>
+              <p class="product-card__category">Цветущие</p>
+              <h3 class="product-card__title"><a href="product.html">Антуриум «Андре»</a></h3>
+              <p class="product-card__description">Красные восковые соцветия держатся до двух месяцев.</p>
+              <ul class="product-card__meta"><li class="product-card__chip">Свет: яркий рассеянный</li><li class="product-card__chip">Высота 45 см</li></ul>
+              <div class="product-card__footer">
+                <p class="product-card__price">2 390 ₽<s class="product-card__old-price">2 790 ₽</s></p>
+                <div>
+                  <a class="button button--small" href="order.html" aria-label="Заказать: Антуриум «Андре»">Заказать</a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="product-card">
+              <a class="product-card__media" href="product.html" tabindex="-1" aria-hidden="true">
+                <img class="product-card__image" src="images/plants/orchid.svg" alt="Орхидея фаленопсис в терракотовом горшке" width="400" height="400" loading="lazy">
+              </a>
+              <p class="product-card__category">Цветущие</p>
+              <h3 class="product-card__title"><a href="product.html">Орхидея фаленопсис</a></h3>
+              <p class="product-card__description">Две цветоносные стрелки, цветёт до трёх месяцев.</p>
+              <ul class="product-card__meta"><li class="product-card__chip">Свет: яркий рассеянный</li><li class="product-card__chip">Высота 50 см</li></ul>
+              <div class="product-card__footer">
+                <p class="product-card__price">1 990 ₽</p>
+                <div>
+                  <a class="button button--small" href="order.html" aria-label="Заказать: Орхидея фаленопсис">Заказать</a>
+                </div>
+              </div>
+            </article>
+          </li>
+          </ul>
+        </section>
+
+        <section class="catalog__group" id="pots" aria-labelledby="pots-title">
+          <h2 class="catalog__group-title" id="pots-title">Кашпо и уход</h2>
+          <ul class="product-grid">
+          <li>
+            <article class="product-card product-card--sale">
+              <span class="product-card__badge product-card__badge--sale">Скидка</span>
+              <a class="product-card__media" href="product.html" tabindex="-1" aria-hidden="true">
+                <img class="product-card__image" src="images/plants/pot.svg" alt="Кашпо «Терракота» 18 см" width="400" height="400" loading="lazy">
+              </a>
+              <p class="product-card__category">Кашпо и уход</p>
+              <h3 class="product-card__title"><a href="product.html">Кашпо «Терракота» 18 см</a></h3>
+              <p class="product-card__description">Глиняное кашпо ручной формовки с дренажным отверстием.</p>
+              <ul class="product-card__meta"><li class="product-card__chip">Ø 18 см</li></ul>
+              <div class="product-card__footer">
+                <p class="product-card__price">990 ₽<s class="product-card__old-price">1 190 ₽</s></p>
+                <div>
+                  <a class="button button--small" href="order.html" aria-label="Заказать: Кашпо «Терракота» 18 см">Заказать</a>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="product-card">
+              <a class="product-card__media" href="product.html" tabindex="-1" aria-hidden="true">
+                <img class="product-card__image" src="images/plants/kit.svg" alt="Набор для пересадки" width="400" height="400" loading="lazy">
+              </a>
+              <p class="product-card__category">Кашпо и уход</p>
+              <h3 class="product-card__title"><a href="product.html">Набор для пересадки</a></h3>
+              <p class="product-card__description">Грунт 5 л, дренаж, совок и перчатки в крафтовой коробке.</p>
+              <ul class="product-card__meta"><li class="product-card__chip">в комплекте 4 предмета</li></ul>
+              <div class="product-card__footer">
+                <p class="product-card__price">1 490 ₽</p>
+                <div>
+                  <a class="button button--small" href="order.html" aria-label="Заказать: Набор для пересадки">Заказать</a>
+                </div>
+              </div>
+            </article>
+          </li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="logo" href="index.html"><svg class="logo__mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#2f5d3a"/><path d="M10 24c0-8 5-13 14-13 0 9-5 14-13 14" fill="#dfe9d8"/><path d="M10 24 18 16" stroke="#2f5d3a" stroke-width="1.6" fill="none"/></svg><span>Листва</span></a>
+          <p>Комнатные растения из подмосковных теплиц. Привозим в коробке-домике и помогаем с уходом первые три месяца.</p>
+        </div>
+        <nav aria-label="Разделы магазина">
+          <h2 class="site-footer__title">Магазин</h2>
+          <ul class="site-footer__list">
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="catalog.html#flowering">Цветущие</a></li>
+            <li><a href="catalog.html#pots">Кашпо и уход</a></li>
+            <li><a href="product.html">Хит недели</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Покупателям">
+          <h2 class="site-footer__title">Покупателям</h2>
+          <ul class="site-footer__list">
+            <li><a href="order.html">Оформить заказ</a></li>
+            <li><a href="order.html#delivery">Доставка и оплата</a></li>
+            <li><a href="care.html">Памятка по уходу</a></li>
+            <li><a href="contacts.html#faq">Вопросы и ответы</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="site-footer__title">Контакты</h2>
+          <address>
+            <ul class="site-footer__list">
+              <li>Москва, ул. Садовая-Черногрязская, 8</li>
+              <li><a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+              <li><a href="mailto:hello@listva-plants.ru">hello@listva-plants.ru</a></li>
+              <li>Ежедневно 10:00–21:00</li>
+            </ul>
+          </address>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© 2026 Листва. Учебный проект.</p>
+        <p>Аппаев Цецен, ЭФБО-13-25</p>
+      </div>
+    </div>
+  </footer>
+  <a class="to-top" href="#top" aria-label="Наверх"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+  <dialog class="modal" id="picker" aria-labelledby="picker-title">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+      <h2 class="modal__title" id="picker-title">Подберём растение под вашу комнату</h2>
+      <p class="modal__text">Два вопроса — и откроем подходящий раздел каталога.</p>
+      <form class="modal__form" action="catalog.html" method="get">
+        <div class="order-form__field">
+          <label class="order-form__label" for="picker-type">Что важнее всего?</label>
+          <select class="order-form__input" id="picker-type" name="category">
+              <option value="large">Крупные растения</option>
+              <option value="easy">Неприхотливые</option>
+              <option value="flowering">Цветущие</option>
+          </select>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="picker-light">Сколько света в комнате?</label>
+          <select class="order-form__input" id="picker-light" name="light">
+            <option value="low">Окна на север, мало солнца</option>
+            <option value="medium">Рассеянный свет весь день</option>
+            <option value="high">Солнечный подоконник</option>
+          </select>
+        </div>
+        <button class="button button--block" type="submit">Показать растения</button>
+      </form>
+    </div>
+  </dialog>
+  <script src="js/main.js"></script>
+</body>
+</html>

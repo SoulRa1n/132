@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Форма заказа комнатных растений на Bootstrap.">
+  <title>Оформление заказа · Листва</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-forest sticky-top" aria-label="Основная навигация">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="images/favicon.svg" alt="" width="32" height="32"><span class="brand-word">Листва</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Категории</a>
+            <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="catalog.html#large">Крупные растения</a></li>
+            <li><a class="dropdown-item" href="catalog.html#easy">Неприхотливые</a></li>
+            <li><a class="dropdown-item" href="catalog.html#flowering">Цветущие</a></li>
+            <li><a class="dropdown-item" href="catalog.html#pots">Кашпо и уход</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Хит недели</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="order.html">Заказ</a></li>
+        </ul>
+        <button class="btn btn-sand ms-lg-3" type="button" data-bs-toggle="modal" data-bs-target="#callbackModal">Заказать звонок</button>
+      </div>
+    </div>
+  </nav>
+  <main class="container py-4">
+    <nav aria-label="Хлебные крошки">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Оформление заказа</li>
+      </ol>
+    </nav>
+    <h1 class="mb-4">Оформление заказа</h1>
+
+    <div class="row g-4">
+      <div class="col-12 col-lg-8">
+        <div class="alert alert-primary d-flex gap-2" role="alert">
+          <span>Поля со звёздочкой обязательны. После отправки менеджер перезвонит в течение 15 минут.</span>
+        </div>
+        <form class="card shadow-sm" action="#" method="post">
+          <div class="card-body p-4">
+            <h2 class="h5 mb-3">Контактные данные</h2>
+            <div class="row g-3">
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="name">Имя и фамилия *</label>
+                <input class="form-control" id="name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="phone">Телефон *</label>
+                <div class="input-group">
+                  <span class="input-group-text">+7</span>
+                  <input class="form-control" id="phone" name="phone" type="tel" autocomplete="tel-national" placeholder="900 000-00-00" required>
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="email">Электронная почта *</label>
+                <div class="input-group">
+                  <span class="input-group-text">@</span>
+                  <input class="form-control" id="email" name="email" type="email" autocomplete="email" aria-describedby="emailHelp" required>
+                </div>
+                <div class="form-text" id="emailHelp">Пришлём чек и памятку по уходу.</div>
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="product">Растение *</label>
+                <select class="form-select" id="product" name="product" required>
+                  <option value="monstera" selected>Монстера деликатесная — 3 490 ₽</option>
+                  <option value="ficus">Фикус лировидный — 4 290 ₽</option>
+                  <option value="sansevieria">Сансевиерия «Лауренти» — 1 290 ₽</option>
+                  <option value="zamioculcas">Замиокулькас — 1 890 ₽</option>
+                  <option value="spathiphyllum">Спатифиллум «Свит Шопен» — 1 590 ₽</option>
+                  <option value="anthurium">Антуриум «Андре» — 2 390 ₽</option>
+                  <option value="chlorophytum">Хлорофитум хохлатый — 690 ₽</option>
+                  <option value="olive" disabled>Оливковое дерево — 5 690 ₽</option>
+                  <option value="orchid">Орхидея фаленопсис — 1 990 ₽</option>
+                  <option value="pilea">Пилея пеперомиевидная — 890 ₽</option>
+                  <option value="pot">Кашпо «Терракота» 18 см — 990 ₽</option>
+                  <option value="kit">Набор для пересадки — 1 490 ₽</option>
+                </select>
+              </div>
+            </div>
+
+            <h2 class="h5 mt-4 mb-3">Доставка</h2>
+            <div class="row g-3">
+              <div class="col-12">
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="delivery" id="d-courier" value="courier" checked>
+                  <label class="form-check-label" for="d-courier">Курьер по Москве</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="delivery" id="d-region" value="region">
+                  <label class="form-check-label" for="d-region">По области</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="delivery" id="d-pickup" value="pickup">
+                  <label class="form-check-label" for="d-pickup">Самовывоз</label>
+                </div>
+              </div>
+              <div class="col-12 col-md-8">
+                <label class="form-label" for="address">Адрес</label>
+                <input class="form-control" id="address" name="address" type="text" autocomplete="street-address" placeholder="Улица, дом, квартира">
+              </div>
+              <div class="col-12 col-md-4">
+                <label class="form-label" for="slot">Интервал</label>
+                <select class="form-select" id="slot" name="slot">
+                  <option>10:00–14:00</option>
+                  <option>14:00–18:00</option>
+                  <option>18:00–22:00</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="comment">Комментарий</label>
+                <textarea class="form-control" id="comment" name="comment" rows="3" placeholder="Домофон, этаж, нужна ли пересадка"></textarea>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="promo">Промокод</label>
+                <div class="input-group">
+                  <input class="form-control" id="promo" name="promo" type="text" placeholder="Например, LISTVA10">
+                  <button class="btn btn-outline-primary" type="button">Применить</button>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="consent" name="consent" required>
+                  <label class="form-check-label" for="consent">Согласен на обработку персональных данных и с <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal">условиями доставки</a> *</label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-footer bg-transparent p-4 d-flex flex-wrap gap-2">
+            <button class="btn btn-primary btn-lg" type="submit">Отправить заявку</button>
+            <button class="btn btn-outline-secondary btn-lg" type="reset">Очистить</button>
+          </div>
+        </form>
+      </div>
+
+      <aside class="col-12 col-lg-4">
+        <div class="card shadow-sm sticky-lg-top order-summary">
+          <div class="card-header bg-forest text-white fw-semibold">Ваш заказ</div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item d-flex justify-content-between"><span>Монстера деликатесная</span><span>3 490 ₽</span></li>
+            <li class="list-group-item d-flex justify-content-between"><span>Доставка</span><span class="text-success">бесплатно</span></li>
+            <li class="list-group-item d-flex justify-content-between fw-bold"><span>Итого</span><span>3 490 ₽</span></li>
+          </ul>
+          <div class="card-body">
+            <div class="alert alert-success small mb-0" role="status">До бесплатной доставки ничего не нужно добирать.</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer class="footer-forest mt-5 pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-lg-5">
+          <p class="brand-word fs-3 mb-2">Листва</p>
+          <p class="mb-0 text-white-50">Комнатные растения из подмосковных теплиц с доставкой по Москве и области.</p>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h2 class="h6 text-uppercase">Магазин</h2>
+          <ul class="list-unstyled d-grid gap-1">
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="product.html">Хит недели</a></li>
+            <li><a href="order.html">Оформить заказ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h2 class="h6 text-uppercase">Разделы</h2>
+          <ul class="list-unstyled d-grid gap-1">
+            <li><a href="catalog.html#large">Крупные</a></li>
+            <li><a href="catalog.html#flowering">Цветущие</a></li>
+            <li><a href="catalog.html#pots">Кашпо</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4 col-lg-3">
+          <h2 class="h6 text-uppercase">Связь</h2>
+          <address class="mb-0">
+            <a href="tel:+74951234567">+7 (495) 123-45-67</a><br>
+            <a href="mailto:hello@listva-plants.ru">hello@listva-plants.ru</a><br>
+            <span class="text-white-50">ежедневно 10:00–21:00</span>
+          </address>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small text-white-50">
+        <span>© 2026 Листва · учебный проект на Bootstrap</span>
+        <span>Аппаев Цецен, ЭФБО-13-25</span>
+      </div>
+    </div>
+  </footer>
+  <div class="modal fade" id="callbackModal" tabindex="-1" aria-labelledby="callbackModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <form action="order.html" method="get">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="callbackModalLabel">Перезвоним за 15 минут</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+          </div>
+          <div class="modal-body">
+            <p class="text-body-secondary">Агроном поможет выбрать растение и ответит на вопросы по уходу.</p>
+            <div class="mb-3">
+              <label class="form-label" for="cb-name">Имя</label>
+              <input class="form-control" id="cb-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <label class="form-label" for="cb-phone">Телефон</label>
+            <div class="input-group mb-3">
+              <span class="input-group-text">+7</span>
+              <input class="form-control" id="cb-phone" name="phone" type="tel" placeholder="900 000-00-00" autocomplete="tel-national" required>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" id="cb-consent" name="consent" type="checkbox" required>
+              <label class="form-check-label" for="cb-consent">Согласен на обработку персональных данных</label>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Отмена</button>
+            <button type="submit" class="btn btn-primary">Жду звонка</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="termsModalLabel">Условия доставки и возврата</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <ul class="mb-0">
+            <li>Доставка по Москве — 390 ₽, бесплатно от 3000 ₽.</li>
+            <li>По области — 590 ₽, бесплатно от 5000 ₽.</li>
+            <li>Растение можно вернуть в течение 7 дней в исходной упаковке.</li>
+            <li>Гарантия на приживаемость — 14 дней с момента получения.</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Понятно</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

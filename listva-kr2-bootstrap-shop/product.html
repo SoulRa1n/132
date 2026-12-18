@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Монстера деликатесная: описание, характеристики, доставка.">
+  <title>Монстера деликатесная · Листва</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-forest sticky-top" aria-label="Основная навигация">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="images/favicon.svg" alt="" width="32" height="32"><span class="brand-word">Листва</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Категории</a>
+            <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="catalog.html#large">Крупные растения</a></li>
+            <li><a class="dropdown-item" href="catalog.html#easy">Неприхотливые</a></li>
+            <li><a class="dropdown-item" href="catalog.html#flowering">Цветущие</a></li>
+            <li><a class="dropdown-item" href="catalog.html#pots">Кашпо и уход</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="product.html">Хит недели</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Заказ</a></li>
+        </ul>
+        <button class="btn btn-sand ms-lg-3" type="button" data-bs-toggle="modal" data-bs-target="#callbackModal">Заказать звонок</button>
+      </div>
+    </div>
+  </nav>
+  <main class="container py-4">
+    <nav aria-label="Хлебные крошки">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumb-item"><a href="catalog.html">Каталог</a></li>
+        <li class="breadcrumb-item"><a href="catalog.html#large">Крупные растения</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Монстера деликатесная</li>
+      </ol>
+    </nav>
+
+    <div class="row g-4 g-lg-5">
+      <div class="col-12 col-lg-6">
+        <div id="productGallery" class="carousel slide rounded-4 overflow-hidden cat-large" aria-label="Фото товара">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img class="d-block w-100" src="images/plants/monstera.svg" alt="Монстера целиком" width="400" height="400">
+            </div>
+            <div class="carousel-item">
+              <img class="d-block w-100" src="images/plants/pot.svg" alt="Подходящее кашпо" width="400" height="400">
+            </div>
+            <div class="carousel-item">
+              <img class="d-block w-100" src="images/plants/kit.svg" alt="Набор для пересадки" width="400" height="400">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#productGallery" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Назад</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#productGallery" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Вперёд</span>
+          </button>
+        </div>
+        <div class="row g-2 mt-1">
+          <div class="col-4">
+            <button class="btn p-0 border-0 w-100 thumb" type="button" data-bs-target="#productGallery" data-bs-slide-to="0" aria-label="Показать фото 1">
+              <img class="img-fluid rounded-3" src="images/plants/monstera.svg" alt="" width="400" height="400">
+            </button>
+          </div>
+          <div class="col-4">
+            <button class="btn p-0 border-0 w-100 thumb" type="button" data-bs-target="#productGallery" data-bs-slide-to="1" aria-label="Показать фото 2">
+              <img class="img-fluid rounded-3" src="images/plants/pot.svg" alt="" width="400" height="400">
+            </button>
+          </div>
+          <div class="col-4">
+            <button class="btn p-0 border-0 w-100 thumb" type="button" data-bs-target="#productGallery" data-bs-slide-to="2" aria-label="Показать фото 3">
+              <img class="img-fluid rounded-3" src="images/plants/kit.svg" alt="" width="400" height="400">
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-6">
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <span class="badge text-bg-success">Хит</span>
+          <span class="badge bg-success-subtle text-success-emphasis">В наличии · 6 шт.</span>
+          <span class="badge text-bg-light border">Артикул LS-0001</span>
+        </div>
+        <h1 class="hero-title">Монстера деликатесная</h1>
+        <p class="lead text-body-secondary">Резные листья до 40 см, быстрый рост и терпимость к пропущенному поливу.</p>
+        <p class="display-6 fw-bold my-4">3 490 ₽</p>
+
+        <form action="order.html" method="get" class="row g-3 align-items-end">
+          <div class="col-12 col-sm-5">
+            <label class="form-label" for="qty">Количество</label>
+            <div class="input-group">
+              <span class="input-group-text">шт.</span>
+              <input class="form-control" id="qty" name="qty" type="number" min="1" max="6" value="1">
+            </div>
+          </div>
+          <div class="col-12 col-sm-7">
+            <label class="form-label" for="pot">Кашпо</label>
+            <select class="form-select" id="pot" name="pot">
+              <option value="">Без кашпо</option>
+              <option value="terracotta">«Терракота» 18 см, +990 ₽</option>
+            </select>
+          </div>
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="gift" name="gift">
+              <label class="form-check-label" for="gift">Добавить открытку с инструкцией по уходу</label>
+            </div>
+          </div>
+          <div class="col-12 d-flex flex-wrap gap-2">
+            <button class="btn btn-primary btn-lg" type="submit">Оформить заказ</button>
+            <button class="btn btn-outline-primary btn-lg" type="button" data-bs-toggle="modal" data-bs-target="#callbackModal">Задать вопрос</button>
+          </div>
+        </form>
+
+        <div class="alert alert-info mt-4 mb-0 small" role="alert">
+          Закажите до 18:00 — привезём завтра с 10:00 до 14:00.
+        </div>
+      </div>
+    </div>
+
+    <section class="mt-5" aria-label="Подробности о товаре">
+      <ul class="nav nav-tabs" id="productTabs" role="tablist">
+        <li class="nav-item" role="presentation"><button class="nav-link active" id="tab-desc" data-bs-toggle="tab" data-bs-target="#pane-desc" type="button" role="tab" aria-controls="pane-desc" aria-selected="true">Описание</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" id="tab-specs" data-bs-toggle="tab" data-bs-target="#pane-specs" type="button" role="tab" aria-controls="pane-specs" aria-selected="false">Характеристики</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" id="tab-faq" data-bs-toggle="tab" data-bs-target="#pane-faq" type="button" role="tab" aria-controls="pane-faq" aria-selected="false">Доставка и возврат</button></li>
+      </ul>
+      <div class="tab-content border border-top-0 rounded-bottom-4 bg-white p-4">
+        <div class="tab-pane fade show active" id="pane-desc" role="tabpanel" aria-labelledby="tab-desc" tabindex="0">
+          <h2 class="h4">О растении</h2>
+          <p>Монстера деликатесная родом из тропических лесов Мексики. Молодые листья цельные, прорези появляются с третьего-четвёртого листа. Через год растение вытянется до метра — понадобится опора из кокосового волокна.</p>
+          <p class="mb-0">Ставьте в 1–2 метрах от восточного или западного окна. Поливайте, когда верхний слой грунта просох на 3 см.</p>
+        </div>
+        <div class="tab-pane fade" id="pane-specs" role="tabpanel" aria-labelledby="tab-specs" tabindex="0">
+          <div class="table-responsive">
+            <table class="table table-striped align-middle mb-0">
+              <caption>Характеристики монстеры</caption>
+              <thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead>
+              <tbody>
+                  <tr><th scope="row">Высота с горшком</th><td>70–75 см</td></tr>
+                  <tr><th scope="row">Горшок</th><td>Ø 21 см, с дренажом</td></tr>
+                  <tr><th scope="row">Свет</th><td>рассеянный, 1–2 м от окна</td></tr>
+                  <tr><th scope="row">Полив</th><td>раз в 7 дней</td></tr>
+                  <tr><th scope="row">Температура</th><td>18–27 °C</td></tr>
+                  <tr><th scope="row">Для животных</th><td>ядовита, ставить выше</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="tab-pane fade" id="pane-faq" role="tabpanel" aria-labelledby="tab-faq" tabindex="0">
+          <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq0" aria-expanded="true" aria-controls="faq0">Как вы упаковываете растение?</button>
+            </h3>
+            <div id="faq0" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Горшок фиксируется в коробке-домике, листья укрываются крафтом. Зимой добавляем термочехол.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">Можно ли вернуть растение?</button>
+            </h3>
+            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Да, в течение 7 дней в исходной упаковке. Гарантия на приживаемость — 14 дней.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Когда пересаживать после покупки?</button>
+            </h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Не раньше чем через 2–3 недели: растению нужно привыкнуть к новому месту.</div>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-5" aria-labelledby="related-title">
+      <h2 class="mb-4" id="related-title">С этим растением берут</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <article class="card card-plant h-100 shadow-sm">
+            <div class="position-relative card-plant__media cat-large">
+              <img class="card-img-top" src="images/plants/ficus.svg" alt="Фикус лировидный" width="400" height="400" loading="lazy">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="small text-body-secondary">Крупные растения</span>
+                <span class="badge rounded-pill bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <h3 class="card-title h5">Фикус лировидный</h3>
+              <p class="card-text text-body-secondary small flex-grow-1">Крупные листья-скрипки, держит форму без подвязки.</p>
+              <p class="fs-4 fw-bold mb-3">4 290 ₽</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 pt-0 pb-3 d-flex gap-2">
+              <a class="btn btn-primary flex-grow-1" href="order.html">В корзину</a>
+              <a class="btn btn-outline-primary" href="product.html" aria-label="Подробнее: Фикус лировидный">Подробнее</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4">
+          <article class="card card-plant h-100 shadow-sm">
+            <div class="position-relative card-plant__media cat-pots">
+              <img class="card-img-top" src="images/plants/pot.svg" alt="Кашпо «Терракота» 18 см" width="400" height="400" loading="lazy">
+              <span class="badge text-bg-danger position-absolute top-0 start-0 m-3">Скидка</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="small text-body-secondary">Кашпо и уход</span>
+                <span class="badge rounded-pill bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <h3 class="card-title h5">Кашпо «Терракота» 18 см</h3>
+              <p class="card-text text-body-secondary small flex-grow-1">Глиняное кашпо ручной формовки с дренажным отверстием.</p>
+              <p class="fs-4 fw-bold mb-3">990 ₽ <del class="text-body-secondary fs-6 fw-normal">1 190 ₽</del></p>
+            </div>
+            <div class="card-footer bg-transparent border-0 pt-0 pb-3 d-flex gap-2">
+              <a class="btn btn-primary flex-grow-1" href="order.html">В корзину</a>
+              <a class="btn btn-outline-primary" href="product.html" aria-label="Подробнее: Кашпо «Терракота» 18 см">Подробнее</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-4">
+          <article class="card card-plant h-100 shadow-sm">
+            <div class="position-relative card-plant__media cat-pots">
+              <img class="card-img-top" src="images/plants/kit.svg" alt="Набор для пересадки" width="400" height="400" loading="lazy">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="small text-body-secondary">Кашпо и уход</span>
+                <span class="badge rounded-pill bg-success-subtle text-success-emphasis">В наличии</span>
+              </div>
+              <h3 class="card-title h5">Набор для пересадки</h3>
+              <p class="card-text text-body-secondary small flex-grow-1">Грунт 5 л, дренаж, совок и перчатки в крафтовой коробке.</p>
+              <p class="fs-4 fw-bold mb-3">1 490 ₽</p>
+            </div>
+            <div class="card-footer bg-transparent border-0 pt-0 pb-3 d-flex gap-2">
+              <a class="btn btn-primary flex-grow-1" href="order.html">В корзину</a>
+              <a class="btn btn-outline-primary" href="product.html" aria-label="Подробнее: Набор для пересадки">Подробнее</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer-forest mt-5 pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-lg-5">
+          <p class="brand-word fs-3 mb-2">Листва</p>
+          <p class="mb-0 text-white-50">Комнатные растения из подмосковных теплиц с доставкой по Москве и области.</p>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h2 class="h6 text-uppercase">Магазин</h2>
+          <ul class="list-unstyled d-grid gap-1">
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="product.html">Хит недели</a></li>
+            <li><a href="order.html">Оформить заказ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h2 class="h6 text-uppercase">Разделы</h2>
+          <ul class="list-unstyled d-grid gap-1">
+            <li><a href="catalog.html#large">Крупные</a></li>
+            <li><a href="catalog.html#flowering">Цветущие</a></li>
+            <li><a href="catalog.html#pots">Кашпо</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4 col-lg-3">
+          <h2 class="h6 text-uppercase">Связь</h2>
+          <address class="mb-0">
+            <a href="tel:+74951234567">+7 (495) 123-45-67</a><br>
+            <a href="mailto:hello@listva-plants.ru">hello@listva-plants.ru</a><br>
+            <span class="text-white-50">ежедневно 10:00–21:00</span>
+          </address>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small text-white-50">
+        <span>© 2026 Листва · учебный проект на Bootstrap</span>
+        <span>Аппаев Цецен, ЭФБО-13-25</span>
+      </div>
+    </div>
+  </footer>
+  <div class="modal fade" id="callbackModal" tabindex="-1" aria-labelledby="callbackModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <form action="order.html" method="get">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="callbackModalLabel">Перезвоним за 15 минут</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+          </div>
+          <div class="modal-body">
+            <p class="text-body-secondary">Агроном поможет выбрать растение и ответит на вопросы по уходу.</p>
+            <div class="mb-3">
+              <label class="form-label" for="cb-name">Имя</label>
+              <input class="form-control" id="cb-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <label class="form-label" for="cb-phone">Телефон</label>
+            <div class="input-group mb-3">
+              <span class="input-group-text">+7</span>
+              <input class="form-control" id="cb-phone" name="phone" type="tel" placeholder="900 000-00-00" autocomplete="tel-national" required>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" id="cb-consent" name="consent" type="checkbox" required>
+              <label class="form-check-label" for="cb-consent">Согласен на обработку персональных данных</label>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Отмена</button>
+            <button type="submit" class="btn btn-primary">Жду звонка</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
